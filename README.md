@@ -1,27 +1,34 @@
 # Hackatotym
 
-**Website:** [Mở thiệp trái tim](https://duongdvh.github.io/Hackatotym/)
+**Trang chính / Main site:** [Mở Hackatotym](https://duongdvh.github.io/Hackatotym/)
+
+**Trang Yeu / Yeu heart page:** [Mở hiệu ứng trái tim hồng](https://duongdvh.github.io/Hackatotym/Yeu/)
+
+**Trang Tym / Tym Canvas page:** [Mở hiệu ứng Canvas](https://duongdvh.github.io/Hackatotym/Yeu/tym/)
 
 <details open>
 <summary><strong>🇻🇳 VN · Hướng dẫn tiếng Việt</strong></summary>
 
 ## Giới thiệu
 
-Trang thiệp tương tác cho phép nhập tên, sau đó mở trang hiệu ứng trái tim có lời nhắn cá nhân hóa.
+Hackatotym là một bộ thiệp và hiệu ứng trái tim chạy trên trình duyệt. Repo gồm trang thiệp nhập tên, trang Yeu với tim hồng và hạt, cùng trang Tym với hoạt ảnh Canvas toàn màn hình.
 
 ## Cách sử dụng
 
-1. Mở [website](https://duongdvh.github.io/Hackatotym/) hoặc mở `index.html`.
-2. Nhập tên vào ô **Tên Người Yêu**.
-3. Chọn **Xem Trái Tim** để mở `heart.html` cùng tên đã nhập.
+1. Mở [trang chính](https://duongdvh.github.io/Hackatotym/) để nhập tên và xem thiệp cá nhân hóa.
+2. Từ trang chính, chọn một trong hai hiệu ứng bổ sung; hoặc mở trực tiếp [Yeu](https://duongdvh.github.io/Hackatotym/Yeu/) và [Tym](https://duongdvh.github.io/Hackatotym/Yeu/tym/).
+3. Không cần cài đặt hay build; đây là website tĩnh.
 
-## Tùy chỉnh và chạy
+## Cấu trúc
 
-Đây là website tĩnh, không cần cài đặt hay build. Có thể mở bằng VS Code Live Server hoặc bật GitHub Pages cho nhánh `main` và thư mục gốc.
+- `index.html`, `heart.html`, `css/`, `images/`: trang thiệp Hackatotym hiện có.
+- `Yeu/index.html`: hiệu ứng trái tim hồng kèm hạt.
+- `Yeu/tym/index.html`: hiệu ứng Canvas Tym; favicon nằm cạnh trang trong `Yeu/tym/`.
 
-- Sửa nội dung và tiêu đề trong `index.html` và `heart.html`.
-- Giao diện biểu mẫu nằm trong `css/`; hình minh họa nằm trong `images/`.
-- Hiệu ứng trái tim và dòng tên được xử lý trong `heart.html`.
+## Tùy chỉnh
+
+- Sửa form và liên kết trang con trong `index.html`; kiểu dáng form ở `css/styles.css`.
+- Sửa hiệu ứng, màu hoặc nội dung trong tệp HTML tương ứng.
 
 </details>
 
@@ -30,21 +37,24 @@ Trang thiệp tương tác cho phép nhập tên, sau đó mở trang hiệu ứ
 
 ## About
 
-An interactive greeting page where a visitor enters a name and opens a heart animation personalized with that name.
+Hackatotym is a browser based collection of greeting cards and heart effects. It includes the name-personalized greeting page, the Yeu pink heart with particles, and the Tym full-screen Canvas animation.
 
 ## Use
 
-1. Open the [website](https://duongdvh.github.io/Hackatotym/) or open `index.html`.
-2. Enter a name in the **Tên Người Yêu** field.
-3. Select **Xem Trái Tim** to open `heart.html` with the entered name.
+1. Open the [main page](https://duongdvh.github.io/Hackatotym/) to enter a name and view the personalized card.
+2. Choose either additional effect from the main page, or open [Yeu](https://duongdvh.github.io/Hackatotym/Yeu/) and [Tym](https://duongdvh.github.io/Hackatotym/Yeu/tym/) directly.
+3. No installation or build is required; this is a static website.
 
-## Customize and run
+## Structure
 
-This is a static site with no installation or build step. Preview it with VS Code Live Server, or enable GitHub Pages for the `main` branch and repository root.
+- `index.html`, `heart.html`, `css/`, and `images/`: the existing Hackatotym greeting page.
+- `Yeu/index.html`: the pink heart and particle animation.
+- `Yeu/tym/index.html`: the Tym Canvas effect; its favicon is stored beside the page in `Yeu/tym/`.
 
-- Edit the text and title in `index.html` and `heart.html`.
-- The form styling is in `css/`; illustrations are in `images/`.
-- The heart effect and displayed name are handled in `heart.html`.
+## Customize
+
+- Edit the form and page links in `index.html`; form styling is in `css/styles.css`.
+- Change each effect, colors, or message in its corresponding HTML file.
 
 </details>
 
