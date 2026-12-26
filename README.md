@@ -23,7 +23,7 @@ Hackatotym là một bộ thiệp và hiệu ứng trái tim chạy trên trình
 
 - `index.html`, `heart.html`, `css/`, `images/`: trang thiệp Hackatotym hiện có.
 - `Yeu/index.html`: hiệu ứng trái tim hồng kèm hạt.
-- `Yeu/tym/index.html`: hiệu ứng Canvas Tym; favicon nằm cạnh trang trong `Yeu/tym/`.
+- `Yeu/tym/index.html`: hiệu ứng Canvas Tym.
 
 ## Tùy chỉnh
 
@@ -49,7 +49,7 @@ Hackatotym is a browser based collection of greeting cards and heart effects. It
 
 - `index.html`, `heart.html`, `css/`, and `images/`: the existing Hackatotym greeting page.
 - `Yeu/index.html`: the pink heart and particle animation.
-- `Yeu/tym/index.html`: the Tym Canvas effect; its favicon is stored beside the page in `Yeu/tym/`.
+- `Yeu/tym/index.html`: the Tym Canvas effect.
 
 ## Customize
 
