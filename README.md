@@ -1,27 +1,27 @@
-# Hackatotym
+# HieuUngTraiTym · Hiệu ứng trái tim
 
-**Trang chính / Main site:** [Mở Hackatotym](https://duongdvh.github.io/Hackatotym/)
+**Trang chính / Main site** (sau khi cập nhật GitHub Pages): [Mở HieuUngTraiTym](https://duongdvh.github.io/HieuUngTraiTym/)
 
-**Trang Yeu / Yeu heart page:** [Mở hiệu ứng trái tim hồng](https://duongdvh.github.io/Hackatotym/Yeu/)
+**Trang Yeu / Yeu heart page:** [Mở hiệu ứng trái tim hồng](https://duongdvh.github.io/HieuUngTraiTym/Yeu/)
 
-**Trang Tym / Tym Canvas page:** [Mở hiệu ứng Canvas](https://duongdvh.github.io/Hackatotym/Yeu/tym/)
+**Trang Tym / Tym Canvas page:** [Mở hiệu ứng Canvas](https://duongdvh.github.io/HieuUngTraiTym/Yeu/tym/)
 
 <details open>
 <summary><strong>🇻🇳 VN · Hướng dẫn tiếng Việt</strong></summary>
 
 ## Giới thiệu
 
-Hackatotym là một bộ thiệp và hiệu ứng trái tim chạy trên trình duyệt. Repo gồm trang thiệp nhập tên, trang Yeu với tim hồng và hạt, cùng trang Tym với hoạt ảnh Canvas toàn màn hình.
+HieuUngTraiTym là một bộ thiệp và hiệu ứng trái tim chạy trên trình duyệt. Repo gồm trang thiệp nhập tên, trang Yeu với tim hồng và hạt, cùng trang Tym với hoạt ảnh Canvas toàn màn hình.
 
 ## Cách sử dụng
 
-1. Mở [trang chính](https://duongdvh.github.io/Hackatotym/) để nhập tên và xem thiệp cá nhân hóa.
-2. Từ trang chính, chọn một trong hai hiệu ứng bổ sung; hoặc mở trực tiếp [Yeu](https://duongdvh.github.io/Hackatotym/Yeu/) và [Tym](https://duongdvh.github.io/Hackatotym/Yeu/tym/).
+1. Mở [trang chính](https://duongdvh.github.io/HieuUngTraiTym/) để nhập tên và xem thiệp cá nhân hóa.
+2. Từ trang chính, chọn một trong hai hiệu ứng bổ sung; hoặc mở trực tiếp [Yeu](https://duongdvh.github.io/HieuUngTraiTym/Yeu/) và [Tym](https://duongdvh.github.io/HieuUngTraiTym/Yeu/tym/).
 3. Không cần cài đặt hay build; đây là website tĩnh.
 
 ## Cấu trúc
 
-- `index.html`, `heart.html`, `css/`, `images/`: trang thiệp Hackatotym hiện có.
+- `index.html`, `heart.html`, `css/`, `images/`: trang thiệp HieuUngTraiTym hiện có.
 - `Yeu/index.html`: hiệu ứng trái tim hồng kèm hạt.
 - `Yeu/tym/index.html`: hiệu ứng Canvas Tym.
 
@@ -57,17 +57,17 @@ Lịch sử gần đây chủ yếu dùng thông điệp mô tả trực tiếp 
 
 ## About
 
-Hackatotym is a browser based collection of greeting cards and heart effects. It includes the name-personalized greeting page, the Yeu pink heart with particles, and the Tym full-screen Canvas animation.
+HieuUngTraiTym is a browser based collection of greeting cards and heart effects. It includes the name-personalized greeting page, the Yeu pink heart with particles, and the Tym full-screen Canvas animation.
 
 ## Use
 
-1. Open the [main page](https://duongdvh.github.io/Hackatotym/) to enter a name and view the personalized card.
-2. Choose either additional effect from the main page, or open [Yeu](https://duongdvh.github.io/Hackatotym/Yeu/) and [Tym](https://duongdvh.github.io/Hackatotym/Yeu/tym/) directly.
+1. Open the [main page](https://duongdvh.github.io/HieuUngTraiTym/) to enter a name and view the personalized card.
+2. Choose either additional effect from the main page, or open [Yeu](https://duongdvh.github.io/HieuUngTraiTym/Yeu/) and [Tym](https://duongdvh.github.io/HieuUngTraiTym/Yeu/tym/) directly.
 3. No installation or build is required; this is a static website.
 
 ## Structure
 
-- `index.html`, `heart.html`, `css/`, and `images/`: the existing Hackatotym greeting page.
+- `index.html`, `heart.html`, `css/`, and `images/`: the existing HieuUngTraiTym greeting page.
 - `Yeu/index.html`: the pink heart and particle animation.
 - `Yeu/tym/index.html`: the Tym Canvas effect.
 
