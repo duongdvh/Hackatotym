@@ -1,4 +1,19 @@
+<p align="right"><a href="./README.md"><img alt="Tiếng Việt" src="https://img.shields.io/badge/VN-Ti%E1%BA%BFng%20Vi%E1%BB%87t-138c78?style=for-the-badge"></a> <a href="./README.en.md"><img alt="English" src="https://img.shields.io/badge/EN-English-355d91?style=for-the-badge"></a></p>
+
 # HieuUngTraiTym · Hiệu ứng trái tim
+<p align="center"><strong>Bộ thiệp và hiệu ứng trái tim tương tác trên web.</strong></p>
+<p align="center">[Mở website](https://duongdvh.github.io/HieuUngTraiTym/) · [GitHub](https://github.com/duongdvh/HieuUngTraiTym)</p>
+<p align="center"><img src="images/figure.svg" alt="Hiệu ứng Trái Tim" width="880"></p>
+<p align="center"><sub>Ảnh minh họa có sẵn trong dự án.</sub></p>
+
+| Điểm nổi bật | Nội dung |
+|---|---|
+| 01 | Thiệp cá nhân hóa |
+| 02 | Hiệu ứng Canvas |
+| 03 | Nhiều chế độ trái tim |
+
+---
+
 
 **Trang chính / Main site** (sau khi cập nhật GitHub Pages): [Mở HieuUngTraiTym](https://duongdvh.github.io/HieuUngTraiTym/)
 
