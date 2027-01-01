@@ -1,73 +1,99 @@
-<p align="right"><a href="./README.md"><img alt="Tiếng Việt" src="https://img.shields.io/badge/VN-Ti%E1%BA%BFng%20Vi%E1%BB%87t-138c78?style=for-the-badge"></a> <a href="./README.en.md"><img alt="English" src="https://img.shields.io/badge/EN-English-355d91?style=for-the-badge"></a></p>
+<div align="right">
+  <a href="README.md"><img src="https://img.shields.io/badge/Tiếng_Việt-red" alt="Tiếng Việt"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English"></a>
+</div>
 
-# Hiệu ứng Trái Tim
-<p align="center"><strong>Interactive browser greeting cards and heart effects.</strong></p>
-<p align="center">[Visit website](https://duongdvh.github.io/HieuUngTraiTym/) · [GitHub](https://github.com/duongdvh/HieuUngTraiTym)</p>
-<p align="center"><img src="images/figure.svg" alt="Hiệu ứng Trái Tim" width="880"></p>
-<p align="center"><sub>Existing illustration from this project.</sub></p>
+# HieuUngTraiTym
 
-| Highlight | Details |
-|---|---|
-| 01 | Personalized card |
-| 02 | Canvas effects |
-| 03 | Heart variations |
-
----
+Personalized greeting cards and interactive browser heart effects.
 
 
-Interactive browser greeting cards and heart effects.
+## Demo
+
+<p align="center"><img src="images/figure.svg" width="880" alt="HieuUngTraiTym"></p>
+
+Existing project illustration, not a screenshot.
+
+[Open demo / view releases](https://duongdvh.github.io/HieuUngTraiTym/)
+
+## Table of contents
+
+- [Introduction](#introduction)
+- [Features](#features)
+- [Technology](#technology)
+- [System requirements and installation](#system-requirements-and-installation)
+- [Usage](#usage)
+- [Configuration](#configuration)
+- [Directory structure](#directory-structure)
+- [Testing](#testing)
+- [Roadmap](#roadmap)
+- [Contributing](#contributing)
+- [FAQ](#faq)
+- [License and contact](#license-and-contact)
+
+## Introduction
+
+For anyone who wants to create a personal greeting and enjoy heart effects in a browser.
 
 ## Features
-- Personalized card
-- Canvas effects
-- Heart variations
 
-## Getting started
-Open [the project website](https://duongdvh.github.io/HieuUngTraiTym/).
+- Greeting personalized by recipient name.
+- Yeu: pink heart and particles.
+- Tym: full-screen Canvas animation.
 
-Read the [detailed guide](README.md) for configuration and privacy limitations.
+## Technology
 
+HTML, CSS, JavaScript, Canvas 2D.
 
----
+## System requirements and installation
 
-## Detailed English guide
+Requires a modern browser; no npm or build. For a local HTTP preview, install Git and Python 3, then run:
 
-## About
+```bash
+git clone https://github.com/duongdvh/HieuUngTraiTym.git
+cd HieuUngTraiTym
+python -m http.server 8080
+```
 
-HieuUngTraiTym is a browser based collection of greeting cards and heart effects. It includes the name-personalized greeting page, the Yeu pink heart with particles, and the Tym full-screen Canvas animation.
+Open http://localhost:8080/. On Windows, use `py -m http.server 8080` if needed.
 
-## Use
+## Usage
 
-1. Open the [main page](https://duongdvh.github.io/HieuUngTraiTym/) to enter a name and view the personalized card.
-2. Choose either additional effect from the main page, or open [Yeu](https://duongdvh.github.io/HieuUngTraiTym/Yeu/) and [Tym](https://duongdvh.github.io/HieuUngTraiTym/Yeu/tym/) directly.
-3. No installation or build is required; this is a static website.
+Open the home page, enter a name and view the card. Select [Yeu](https://duongdvh.github.io/HieuUngTraiTym/Yeu/) or [Tym](https://duongdvh.github.io/HieuUngTraiTym/Yeu/tym/) for other effects.
 
-## Structure
+## Configuration
 
-- `index.html`, `heart.html`, `css/`, and `images/`: the existing HieuUngTraiTym greeting page.
-- `Yeu/index.html`: the pink heart and particle animation.
-- `Yeu/tym/index.html`: the Tym Canvas effect.
+Edit the form and links in `index.html`, styling in `css/styles.css`, and colors/messages in the relevant HTML. No backend configuration.
 
-## Customize
+## Directory structure
 
-- Edit the form and page links in `index.html`; form styling is in `css/styles.css`.
-- Change each effect, colors, or message in its corresponding HTML file.
+- `index.html`
+- `heart.html`
+- `css/`
+- `images/`
+- `Yeu/index.html`
+- `Yeu/tym/index.html`
 
+## Testing
 
-## Naming and commit conventions
+Open the UI on desktop and mobile, exercise the primary flow, inspect console and asset paths.
 
-These notes describe the current structure and suggest a consistent approach for new changes; existing file names and history are not automatically renamed or rewritten.
+## Roadmap
 
-### Naming
+[CẦN BỔ SUNG] — official roadmap not confirmed.
 
-- Preserve the case-sensitive `Yeu/index.html`, `Yeu/tym/index.html`, and `css/styles.css` paths and existing links.
-- Prefer descriptive names for new files and folders; use lowercase kebab-case where appropriate, without overriding framework conventions or existing Python/module names. Paths are case-sensitive; update references if a rename is necessary.
-- New branch names may describe their purpose, e.g. `feat/short-description` or `fix/short-description`; keep the existing default branch.
+## Contributing
 
-### Commits
+Dedicated `CONTRIBUTING.md`: [CẦN BỔ SUNG]. Open an issue or PR, keep the scope focused, verify changes and do not commit tokens or private data.
 
-Recent history mainly uses direct English descriptions. Use a concise imperative subject for new commits, e.g. `Add image preview`, `Fix mobile layout`, `Update setup guide`; do not rewrite existing history.
+## FAQ
 
-- Keep each commit focused; inspect `git status`, `git diff`, and `git diff --cached`, then run the checks relevant to the change.
-- Never commit secrets, real `.env` files, private data, or unnecessary generated files. Check third-party licenses and retain required notices and attribution.
-- Add a `Co-authored-by: Name <email>` trailer only for a real consenting co-author; do not rewrite shared history. On GitHub use **Commit changes…**, or stage specific files and use `git commit -m "Describe the change"`.
+**Is a server required?** No; static pages work via GitHub Pages. Preserve case-sensitive paths.
+
+## License and contact
+
+See the terms and scope in the [existing LICENSE](LICENSE). This documentation does not modify licensing or asset rights.
+
+Repository owner / contact: [@duongdvh](https://github.com/duongdvh). Report issues via [Issues](https://github.com/duongdvh/HieuUngTraiTym/issues).
+
+**Detailed documentation before standardization:** [README.en.md](https://github.com/duongdvh/HieuUngTraiTym/blob/c396a7424e19ce7b354ff0cb6fe831cc94d0cbf7/README.en.md). Retained for advanced instructions and prior conventions; recheck against current source.

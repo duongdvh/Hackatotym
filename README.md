@@ -1,117 +1,99 @@
-<p align="right"><a href="./README.md"><img alt="Tiếng Việt" src="https://img.shields.io/badge/VN-Ti%E1%BA%BFng%20Vi%E1%BB%87t-138c78?style=for-the-badge"></a> <a href="./README.en.md"><img alt="English" src="https://img.shields.io/badge/EN-English-355d91?style=for-the-badge"></a></p>
+<div align="right">
+  <a href="README.md"><img src="https://img.shields.io/badge/Tiếng_Việt-red" alt="Tiếng Việt"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English"></a>
+</div>
 
-# HieuUngTraiTym · Hiệu ứng trái tim
-<p align="center"><strong>Bộ thiệp và hiệu ứng trái tim tương tác trên web.</strong></p>
-<p align="center">[Mở website](https://duongdvh.github.io/HieuUngTraiTym/) · [GitHub](https://github.com/duongdvh/HieuUngTraiTym)</p>
-<p align="center"><img src="images/figure.svg" alt="Hiệu ứng Trái Tim" width="880"></p>
-<p align="center"><sub>Ảnh minh họa có sẵn trong dự án.</sub></p>
+# HieuUngTraiTym
 
-| Điểm nổi bật | Nội dung |
-|---|---|
-| 01 | Thiệp cá nhân hóa |
-| 02 | Hiệu ứng Canvas |
-| 03 | Nhiều chế độ trái tim |
-
----
+Bộ thiệp cá nhân hóa và hiệu ứng trái tim tương tác trên web.
 
 
-**Trang chính / Main site** (sau khi cập nhật GitHub Pages): [Mở HieuUngTraiTym](https://duongdvh.github.io/HieuUngTraiTym/)
+## Demo
 
-**Trang Yeu / Yeu heart page:** [Mở hiệu ứng trái tim hồng](https://duongdvh.github.io/HieuUngTraiTym/Yeu/)
+<p align="center"><img src="images/figure.svg" width="880" alt="HieuUngTraiTym"></p>
 
-**Trang Tym / Tym Canvas page:** [Mở hiệu ứng Canvas](https://duongdvh.github.io/HieuUngTraiTym/Yeu/tym/)
+Minh họa có sẵn, không phải ảnh chụp ứng dụng.
 
-<details open>
-<summary><strong>🇻🇳 VN · Hướng dẫn tiếng Việt</strong></summary>
+[Mở demo / xem bản phát hành](https://duongdvh.github.io/HieuUngTraiTym/)
+
+## Mục lục
+
+- [Giới thiệu](#giới-thiệu)
+- [Tính năng chính](#tính-năng-chính)
+- [Công nghệ sử dụng](#công-nghệ-sử-dụng)
+- [Yêu cầu hệ thống và cài đặt](#yêu-cầu-hệ-thống-và-cài-đặt)
+- [Cách dùng](#cách-dùng)
+- [Cấu hình và biến môi trường](#cấu-hình-và-biến-môi-trường)
+- [Cấu trúc thư mục](#cấu-trúc-thư-mục)
+- [Kiểm thử](#kiểm-thử)
+- [Lộ trình](#lộ-trình)
+- [Đóng góp](#đóng-góp)
+- [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
+- [Giấy phép và liên hệ](#giấy-phép-và-liên-hệ)
 
 ## Giới thiệu
 
-HieuUngTraiTym là một bộ thiệp và hiệu ứng trái tim chạy trên trình duyệt. Repo gồm trang thiệp nhập tên, trang Yeu với tim hồng và hạt, cùng trang Tym với hoạt ảnh Canvas toàn màn hình.
+Dành cho người muốn tạo một lời nhắn nhỏ và trải nghiệm hiệu ứng trái tim trong trình duyệt.
 
-## Cách sử dụng
+## Tính năng chính
 
-1. Mở [trang chính](https://duongdvh.github.io/HieuUngTraiTym/) để nhập tên và xem thiệp cá nhân hóa.
-2. Từ trang chính, chọn một trong hai hiệu ứng bổ sung; hoặc mở trực tiếp [Yeu](https://duongdvh.github.io/HieuUngTraiTym/Yeu/) và [Tym](https://duongdvh.github.io/HieuUngTraiTym/Yeu/tym/).
-3. Không cần cài đặt hay build; đây là website tĩnh.
+- Thiệp theo tên người nhận.
+- Yeu: trái tim hồng và hạt chuyển động.
+- Tym: hoạt ảnh Canvas toàn màn hình.
 
-## Cấu trúc
+## Công nghệ sử dụng
 
-- `index.html`, `heart.html`, `css/`, `images/`: trang thiệp HieuUngTraiTym hiện có.
-- `Yeu/index.html`: hiệu ứng trái tim hồng kèm hạt.
-- `Yeu/tym/index.html`: hiệu ứng Canvas Tym.
+HTML, CSS, JavaScript, Canvas 2D.
 
-## Tùy chỉnh
+## Yêu cầu hệ thống và cài đặt
 
-- Sửa form và liên kết trang con trong `index.html`; kiểu dáng form ở `css/styles.css`.
-- Sửa hiệu ứng, màu hoặc nội dung trong tệp HTML tương ứng.
+Cần trình duyệt hiện đại. Không cần npm hoặc build. Để thử qua HTTP cục bộ, cài Git và Python 3 rồi chạy:
 
+```bash
+git clone https://github.com/duongdvh/HieuUngTraiTym.git
+cd HieuUngTraiTym
+python -m http.server 8080
+```
 
-## Quy tắc đặt tên và commit
+Mở http://localhost:8080/. Windows có thể dùng `py -m http.server 8080`.
 
-Những điểm bên dưới ghi nhận cấu trúc hiện có và đề xuất cách thống nhất cho thay đổi mới; không yêu cầu đổi tên tệp hoặc sửa commit cũ.
+## Cách dùng
 
-### Đặt tên
+Mở trang chính, nhập tên và xem thiệp. Chọn [Yeu](https://duongdvh.github.io/HieuUngTraiTym/Yeu/) hoặc [Tym](https://duongdvh.github.io/HieuUngTraiTym/Yeu/tym/) để xem hiệu ứng khác.
 
-- Giữ nguyên đường dẫn phân biệt chữ hoa/thường `Yeu/index.html`, `Yeu/tym/index.html`, `css/styles.css` và các liên kết hiện có.
-- Với tệp/thư mục mới, ưu tiên tên mô tả rõ, chữ thường và gạch ngang khi phù hợp với loại dự án; không áp dụng máy móc cho tên framework, file Python hoặc những tên đã có. Đường dẫn phân biệt chữ hoa/thường; khi đổi tên cần sửa mọi tham chiếu.
-- Nhánh mới có thể đặt theo mục đích như `feat/mo-ta-ngan` hoặc `fix/mo-ta-ngan`; giữ nguyên nhánh mặc định hiện tại.
+## Cấu hình và biến môi trường
 
-### Commit
+Sửa biểu mẫu và liên kết trong `index.html`, giao diện trong `css/styles.css`, màu/lời nhắn trong HTML tương ứng. Không có cấu hình backend.
 
-Lịch sử gần đây chủ yếu dùng thông điệp mô tả trực tiếp bằng tiếng Anh. Với commit mới, dùng câu ngắn bắt đầu bằng động từ, ví dụ `Add image preview`, `Fix mobile layout`, `Update setup guide`. Một số commit cũ có thể khác; không viết lại lịch sử.
+## Cấu trúc thư mục
 
-- Chỉ đưa một nhóm thay đổi liên quan vào mỗi commit; kiểm tra `git status`, `git diff`, phần đã chọn bằng `git diff --cached` và chạy kiểm tra phù hợp trước khi commit.
-- Không commit mật khẩu, token, `.env` thật, dữ liệu riêng tư hoặc file sinh không cần thiết. Khi dùng mã/tài nguyên bên ngoài, kiểm tra giấy phép, giữ thông báo bản quyền và ghi nguồn theo yêu cầu.
-- Nếu có đồng tác giả thật sự, chỉ thêm `Co-authored-by: Tên <email>` khi thông tin chính xác và được đồng ý; không sửa tác giả hay viết lại lịch sử đã chia sẻ.
-- Trên GitHub dùng **Commit changes…**; trên máy có thể chọn tệp bằng `git add <đường-dẫn>`, xem `git diff --cached`, rồi dùng `git commit -m "Mô tả thay đổi"`. Đẩy lên nhánh đã chọn và tạo pull request khi cần xem lại.
+- `index.html`
+- `heart.html`
+- `css/`
+- `images/`
+- `Yeu/index.html`
+- `Yeu/tym/index.html`
 
-</details>
+## Kiểm thử
 
-<details>
-<summary><strong>🇬🇧 EN · English guide</strong></summary>
+Mở giao diện trên desktop và điện thoại, thực hiện luồng chính, kiểm tra console và đường dẫn tệp.
 
-## About
+## Lộ trình
 
-HieuUngTraiTym is a browser based collection of greeting cards and heart effects. It includes the name-personalized greeting page, the Yeu pink heart with particles, and the Tym full-screen Canvas animation.
+[CẦN BỔ SUNG] — lộ trình chính thức chưa xác nhận.
 
-## Use
+## Đóng góp
 
-1. Open the [main page](https://duongdvh.github.io/HieuUngTraiTym/) to enter a name and view the personalized card.
-2. Choose either additional effect from the main page, or open [Yeu](https://duongdvh.github.io/HieuUngTraiTym/Yeu/) and [Tym](https://duongdvh.github.io/HieuUngTraiTym/Yeu/tym/) directly.
-3. No installation or build is required; this is a static website.
+Hướng dẫn `CONTRIBUTING.md`: [CẦN BỔ SUNG]. Mở issue hoặc PR, giữ phạm vi nhỏ, kiểm tra thay đổi, không commit token hoặc dữ liệu riêng tư.
 
-## Structure
+## Câu hỏi thường gặp
 
-- `index.html`, `heart.html`, `css/`, and `images/`: the existing HieuUngTraiTym greeting page.
-- `Yeu/index.html`: the pink heart and particle animation.
-- `Yeu/tym/index.html`: the Tym Canvas effect.
+**Có cần máy chủ?** Không; trang tĩnh có thể chạy qua GitHub Pages. Giữ đúng chữ hoa/thường của đường dẫn.
 
-## Customize
+## Giấy phép và liên hệ
 
-- Edit the form and page links in `index.html`; form styling is in `css/styles.css`.
-- Change each effect, colors, or message in its corresponding HTML file.
+Xem điều khoản và phạm vi trong [LICENSE hiện có](LICENSE). Tài liệu này không thay đổi giấy phép hoặc quyền đối với tài nguyên.
 
+Chủ repo / liên hệ: [@duongdvh](https://github.com/duongdvh). Báo lỗi tại [Issues](https://github.com/duongdvh/HieuUngTraiTym/issues).
 
-## Naming and commit conventions
-
-These notes describe the current structure and suggest a consistent approach for new changes; existing file names and history are not automatically renamed or rewritten.
-
-### Naming
-
-- Preserve the case-sensitive `Yeu/index.html`, `Yeu/tym/index.html`, and `css/styles.css` paths and existing links.
-- Prefer descriptive names for new files and folders; use lowercase kebab-case where appropriate, without overriding framework conventions or existing Python/module names. Paths are case-sensitive; update references if a rename is necessary.
-- New branch names may describe their purpose, e.g. `feat/short-description` or `fix/short-description`; keep the existing default branch.
-
-### Commits
-
-Recent history mainly uses direct English descriptions. Use a concise imperative subject for new commits, e.g. `Add image preview`, `Fix mobile layout`, `Update setup guide`; do not rewrite existing history.
-
-- Keep each commit focused; inspect `git status`, `git diff`, and `git diff --cached`, then run the checks relevant to the change.
-- Never commit secrets, real `.env` files, private data, or unnecessary generated files. Check third-party licenses and retain required notices and attribution.
-- Add a `Co-authored-by: Name <email>` trailer only for a real consenting co-author; do not rewrite shared history. On GitHub use **Commit changes…**, or stage specific files and use `git commit -m "Describe the change"`.
-
-</details>
-
-## Công nghệ / Built with
-
-HTML, CSS và JavaScript thuần / Plain HTML, CSS, and JavaScript.
+**Tài liệu chi tiết trước lần chuẩn hóa:** [README.md](https://github.com/duongdvh/HieuUngTraiTym/blob/c396a7424e19ce7b354ff0cb6fe831cc94d0cbf7/README.md). Giữ liên kết để tra cứu hướng dẫn nâng cao và quy tắc cũ; kiểm tra lại nếu mã nguồn thay đổi.
