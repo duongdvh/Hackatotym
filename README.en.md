@@ -16,21 +16,6 @@ Existing project illustration, not a screenshot.
 
 [Open demo / view releases](https://duongdvh.github.io/HieuUngTraiTym/)
 
-## Table of contents
-
-- [Introduction](#introduction)
-- [Features](#features)
-- [Technology](#technology)
-- [System requirements and installation](#system-requirements-and-installation)
-- [Usage](#usage)
-- [Configuration](#configuration)
-- [Directory structure](#directory-structure)
-- [Testing](#testing)
-- [Roadmap](#roadmap)
-- [Contributing](#contributing)
-- [FAQ](#faq)
-- [License and contact](#license-and-contact)
-
 ## Introduction
 
 For anyone who wants to create a personal greeting and enjoy heart effects in a browser.
